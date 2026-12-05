@@ -122,3 +122,7 @@ node_modules/
 /build-vision-spark/
 /terminal/.venv-build/
 /.venv-build/
+
+# My engine build artifacts
+/work-rx6000/
+/work-rx6000.bak/
